@@ -1,69 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_alignParentTop="true"
-        android:layout_above="@+id/btn_top"
-        android:orientation="vertical">
-
-        <Button
-            android:id="@+id/btn_def"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="普通弹窗"/>
-
-        <Button
-            android:id="@+id/btn_list"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="评论列表弹窗"/>
-
-    </LinearLayout>
-
     <Button
-        android:id="@+id/btn_full"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:id="@+id/btn_draw"
+        android:layout_width="200dp"
+        android:layout_height="80dp"
         android:layout_centerInParent="true"
-        android:text="全屏弹窗"/>
+        android:text="开始绘画"
+        android:textSize="24sp" />
 
     <Button
-        android:id="@+id/btn_top"
+        android:id="@+id/btn_records"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_centerHorizontal="true"
-        android:layout_above="@+id/btn_full"
-        android:text="顶部弹窗"/>
-
-    <Button
-        android:id="@+id/btn_bottom"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerHorizontal="true"
-        android:layout_below="@+id/btn_full"
-        android:text="底部弹窗"/>
-
-    <Button
-        android:id="@+id/btn_left"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerVertical="true"
-        android:layout_toLeftOf="@+id/btn_full"
-        android:text="左侧弹窗"/>
-
-    <Button
-        android:id="@+id/btn_right"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerVertical="true"
-        android:layout_toRightOf="@+id/btn_full"
-        android:text="右侧弹窗"/>
+        android:layout_below="@+id/btn_draw"
+        android:layout_marginTop="32dp"
+        android:text="查看绘画记录"
+        android:textSize="18sp" />
 
 </RelativeLayout>
