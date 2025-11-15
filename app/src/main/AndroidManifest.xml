@@ -15,12 +15,21 @@
         <activity
             android:name=".MainActivity"
             android:configChanges="orientation|keyboardHidden|screenSize">
+        </activity>
+
+        <activity
+            android:name="pers.goweii.tetris.TetrisActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name="pers.goweii.tetris.RecordListActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize" />
+
 
         <meta-data
             android:name="android.max_aspect"
