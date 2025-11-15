@@ -1,5 +1,5 @@
 <resources>
     <string name="app_name">AnyDialog</string>
-
+    <string name="accessibility_service_description">自动截屏服务，用于定时截取屏幕并保存记录</string>
     <string name="dialog_msg">简化dialog创建，内置5个默认样式，力求还原Android系统动画效果</string>
 </resources>
