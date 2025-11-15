@@ -1,6 +1,7 @@
 apply plugin: 'com.android.application'
 apply plugin: 'kotlin-android-extensions'
 apply plugin: 'kotlin-android'
+apply plugin: 'org.greenrobot.greendao'
 
 android {
     compileSdkVersion 28
@@ -33,7 +34,18 @@ dependencies {
     implementation 'androidx.recyclerview:recyclerview:1.1.0'
     implementation 'androidx.cardview:cardview:1.0.0'
     implementation project(':anydialog')
+    implementation 'org.greenrobot:greendao:3.2.2'
 }
+
+// GreenDAO配置
+greendao {
+    schemaVersion 1
+    daoPackage 'pers.goweii.anydialog.db.gen'
+    targetGenDir 'src/main/java'
+    generateTests false
+    targetGenDirTests 'src/androidTest/java'
+}
+
 repositories {
     mavenCentral()
 }
