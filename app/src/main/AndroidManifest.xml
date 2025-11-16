@@ -22,6 +22,10 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".sudoku.SudokuActivity" />
+        <activity android:name=".sudoku.GameRecordActivity" />
+        <activity android:name=".sudoku.GameSettingsActivity" />
+
         <meta-data
             android:name="android.max_aspect"
             android:value="2.1" />

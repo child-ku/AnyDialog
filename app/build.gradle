@@ -1,6 +1,7 @@
 apply plugin: 'com.android.application'
 apply plugin: 'kotlin-android-extensions'
 apply plugin: 'kotlin-android'
+apply plugin: 'org.greenrobot.greendao'
 
 android {
     compileSdkVersion 28
@@ -23,6 +24,11 @@ android {
         sourceCompatibility JavaVersion.VERSION_1_8
         targetCompatibility JavaVersion.VERSION_1_8
     }
+    greendao {
+        schemaVersion 1
+        daoPackage 'pers.goweii.sudoku.db'
+        targetGenDir 'src/main/java'
+    }
 }
 
 dependencies {
@@ -33,7 +39,15 @@ dependencies {
     implementation 'androidx.recyclerview:recyclerview:1.1.0'
     implementation 'androidx.cardview:cardview:1.0.0'
     implementation project(':anydialog')
+    
+    // 暂时移除GreenDAO依赖，改用其他方式实现数据持久化
+    // implementation 'org.greenrobot:greendao:3.3.0'
+    // annotationProcessor 'org.greenrobot:greendao-compiler:3.3.0'
+    
+    // 音乐播放依赖
+    implementation 'androidx.media:media:1.0.0'
 }
 repositories {
     mavenCentral()
+    maven { url 'https://jitpack.io' }
 }
