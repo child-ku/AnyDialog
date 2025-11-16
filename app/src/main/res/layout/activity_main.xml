@@ -66,4 +66,12 @@
         android:layout_toRightOf="@+id/btn_full"
         android:text="右侧弹窗"/>
 
+    <Button
+        android:id="@+id/btn_link_game"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/btn_bottom"
+        android:text="连连看游戏"/>
+
 </RelativeLayout>

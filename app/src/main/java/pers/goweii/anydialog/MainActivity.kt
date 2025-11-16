@@ -91,6 +91,10 @@ class MainActivity : AppCompatActivity() {
                 }
             }.show()
         }
+        btn_link_game.setOnClickListener {
+            val intent = Intent(this, pers.goweii.linkgame.LinkGameActivity::class.java)
+            startActivity(intent)
+        }
     }
 
     private fun RecyclerView.init(h: Boolean) {
