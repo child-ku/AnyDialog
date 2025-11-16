@@ -66,4 +66,12 @@
         android:layout_toRightOf="@+id/btn_full"
         android:text="右侧弹窗"/>
 
+    <Button
+        android:id="@+id/btn_calendar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:text="日历应用"
+        android:layout_margin="16dp"/>
+
 </RelativeLayout>

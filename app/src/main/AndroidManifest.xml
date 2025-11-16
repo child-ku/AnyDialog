@@ -21,6 +21,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".CalendarActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize">
+        </activity>
 
         <meta-data
             android:name="android.max_aspect"

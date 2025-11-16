@@ -1,6 +1,7 @@
 package pers.goweii.anydialog
 
 import androidx.appcompat.app.AppCompatActivity
+import android.content.Intent
 import android.os.Bundle
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -90,6 +91,9 @@ class MainActivity : AppCompatActivity() {
                     find<RecyclerView>(R.id.rvv)?.init(false)
                 }
             }.show()
+        }
+        btn_calendar.setOnClickListener {
+            startActivity(Intent(this, CalendarActivity::class.java))
         }
     }
 
