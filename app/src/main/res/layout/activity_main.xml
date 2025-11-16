@@ -1,69 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
     tools:context=".MainActivity">
 
+    <!-- 顶部输入区域 -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_alignParentTop="true"
-        android:layout_above="@+id/btn_top"
-        android:orientation="vertical">
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:background="@android:color/white"
+        android:elevation="4dp">
+
+        <EditText
+            android:id="@+id/et_memo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="输入备忘信息"
+            android:maxLines="3"
+            android:padding="8dp"
+            android:background="@drawable/bg_dialog_list"
+            android:layout_marginRight="8dp"/>
 
         <Button
-            android:id="@+id/btn_def"
-            android:layout_width="match_parent"
+            android:id="@+id/btn_add"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="普通弹窗"/>
-
-        <Button
-            android:id="@+id/btn_list"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="评论列表弹窗"/>
+            android:text="添加"
+            android:backgroundTint="@android:color/holo_blue_light"
+            android:textColor="@android:color/white"/>
 
     </LinearLayout>
 
-    <Button
-        android:id="@+id/btn_full"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerInParent="true"
-        android:text="全屏弹窗"/>
+    <!-- 备忘录列表 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_memos"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/background_light"
+        android:padding="8dp"/>
 
-    <Button
-        android:id="@+id/btn_top"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerHorizontal="true"
-        android:layout_above="@+id/btn_full"
-        android:text="顶部弹窗"/>
-
-    <Button
-        android:id="@+id/btn_bottom"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerHorizontal="true"
-        android:layout_below="@+id/btn_full"
-        android:text="底部弹窗"/>
-
-    <Button
-        android:id="@+id/btn_left"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerVertical="true"
-        android:layout_toLeftOf="@+id/btn_full"
-        android:text="左侧弹窗"/>
-
-    <Button
-        android:id="@+id/btn_right"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_centerVertical="true"
-        android:layout_toRightOf="@+id/btn_full"
-        android:text="右侧弹窗"/>
-
-</RelativeLayout>
+</LinearLayout>
