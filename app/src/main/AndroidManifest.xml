@@ -3,6 +3,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     package="pers.goweii.anydialog">
 
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -21,6 +23,14 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".华容道.MainActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="数字华容道" />
+        <activity
+            android:name=".华容道.RecordActivity"
+            android:configChanges="orientation|keyboardHidden|screenSize"
+            android:label="游戏记录" />
 
         <meta-data
             android:name="android.max_aspect"
