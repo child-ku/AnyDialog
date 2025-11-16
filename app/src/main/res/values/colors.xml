@@ -3,4 +3,12 @@
     <color name="colorPrimary">#3F51B5</color>
     <color name="colorPrimaryDark">#303F9F</color>
     <color name="colorAccent">#FF4081</color>
+    
+    <color name="colorOriginalNumber">#333333</color>
+    <color name="colorUserNumber">#0066cc</color>
+    <color name="colorOriginalCell">#ffffff</color>
+    <color name="colorUserCell">#f0f0f0</color>
+    <color name="colorSelectedCell">#ffeb3b</color>
+    <color name="colorBorder">#000000</color>
+    <color name="colorCellBackground">#ffffff</color>
 </resources>
