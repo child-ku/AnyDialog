@@ -1,6 +1,7 @@
 package pers.goweii.anydialog
 
 import androidx.appcompat.app.AppCompatActivity
+import android.content.Intent
 import android.os.Bundle
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -12,24 +13,21 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
+        btn_def.text = "开始五子棋游戏"
         btn_def.setOnClickListener {
-            AnyDialog(this) {
-                style = AnyDialog.Style.CENTER
-                contentRes = R.layout.dialog_def
-                clickDismiss(R.id.tv_close)
-            }.show()
+            startActivity(Intent(this, GobangGameActivity::class.java))
         }
         btn_list.setOnClickListener {
-            AnyDialog(this) {
-                style = AnyDialog.Style.BOTTOM
-                fullscreen = true
-                fitSystemWindow = true
-                contentRes = R.layout.dialog_list
-                clickDismiss(R.id.tv_close)
-                bindData {
+            AnyDialog.with(this)
+                .style(AnyDialog.Style.BOTTOM)
+                .fullscreen(true)
+                .fitSystemWindow(true)
+                .contentRes(R.layout.dialog_list)
+                .clickDismiss(R.id.tv_close)
+                .bindData {
                     find<RecyclerView>(R.id.rvv)?.init(false)
                 }
-            }.show()
+                .show()
         }
         btn_full.setOnClickListener {
             FullscreenDialog(this).apply {
