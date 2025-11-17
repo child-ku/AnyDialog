@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Auto Screenshot</string>
+    <string name="accessibility_service_description">自动截图服务需要无障碍权限来执行截图操作</string>
+    <string name="btn_enable_accessibility">开启无障碍服务</string>
+    <string name="btn_start_service">开始自动截图</string>
+    <string name="btn_stop_service">停止自动截图</string>
+    <string name="btn_delete">删除</string>
+    <string name="title_screenshot_list">截图记录</string>
+    <string name="msg_accessibility_not_enabled">请先开启无障碍服务</string>
+    <string name="msg_delete_confirm">确定要删除这条记录吗？</string>
+    <string name="msg_delete_success">删除成功</string>
+</resources>
